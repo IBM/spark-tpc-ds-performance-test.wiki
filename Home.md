@@ -77,7 +77,7 @@ and integrate your systems more effectively.
 
 # Blog
 
-blog
+COMING!!!
 
 # Links
 
