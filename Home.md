@@ -36,6 +36,11 @@ Apache Spark is a popular distributed data processing engine that is built aroun
 
 We can evaluate and measure the performance of Spark SQL using the TPC-DS benchmark. TPC-DS is a widely used industry standard decision support benchmark that is used to evaluate performance of data processing engines. Given that TPC-DS exercises some key data warehouse features, running TPC-DS successfully reflects the readiness of Spark in terms of addressing the need of a data warehouse application. Apache Spark v2.0 supports all the ninety-nine decision support queries that is part of this TPC-DS benchmark.
 
+There are many other useful reasons for running TPC-DS on your Spark installation:
+- Sanity check to make sure there are no possible configuration or installation issues.
+- To compare against other potential competing engine solutions.
+- Run before/after tests to verify performance gains when upgrading.
+
 This journey is aimed at helping Spark developers quickly setup and run the TPC-DS benchmark in their own development setup. 
 
 When the reader has completed this journey, they will understand the following:
