@@ -4,7 +4,7 @@ Explore Spark SQL and its performance using TPC-DS workload
 
 # Short Description
 
-Evaluate and measure the performance of Spark SQL using the TPC-DS benchmark. Learn to setup and run the TPC-DS benchmark in your own development environment. 
+Learn how to setup and run the TPC-DS benchmark to evaluate and measure the performance of your Spark SQL system.
 
 # Offering Type
 
@@ -12,7 +12,7 @@ Cognitive
 
 # Introduction
 
-Two sentence introduction
+This journey demonstrates how to evaluate and test your Apache Spark cluster by using TPC-DS benchmark workloads. Two modes of execution are described: 1) using an interactive command line shell script, and 2) using a Jupyter notebook running in the IBM Data Science Experience (DSX). 
 
 # Author
 
@@ -32,12 +32,19 @@ By [Dilip Biswal](https://github.com/dilipbiswal) and [Rich Hagarty](https://dev
 
 # Overview
 
-Two to three sentences about what the journey does and uses.
+Apache Spark is a popular distributed data processing engine that is built around speed, ease of use and sophisticated analytics, with APIs in Java, Scala, Python, R, and SQL. Like other data processing engines, Spark has a unified optimization engine that computes the optimal way to execute a workload with the main purpose of reducing the disk IO and CPU usage.   
 
-When the reader has completed this journey, they will understand how to:
+We can evaluate and measure the performance of Spark SQL using the TPC-DS benchmark. TPC-DS is a widely used industry standard decision support benchmark that is used to evaluate performance of data processing engines. Given that TPC-DS exercises some key data warehouse features, running TPC-DS successfully reflects the readiness of Spark in terms of addressing the need of a data warehouse application. Apache Spark v2.0 supports all the ninety-nine decision support queries that is part of this TPC-DS benchmark.
 
-* goal 1
-* goal 2
+This journey is aimed at helping Spark developers quickly setup and run the TPC-DS benchmark in their own development setup. 
+
+When the reader has completed this journey, they will understand the following:
+
+* How to setup the TPC-DS toolkit 
+* How to generate TPC-DS datasets at different scale factor 
+* How to create Spark database artifacts 
+* How to run TPC-DS benchmark queries on Spark in local mode and see the results 
+* Things to consider when increasing the data scale and run against a spark cluster 
 
 # Flow
 
