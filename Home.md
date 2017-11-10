@@ -82,7 +82,7 @@ and integrate your systems more effectively.
 
 # Blog
 
-COMING!!!
+[https://developer.ibm.com/code/?p=23793&preview=true](https://developer.ibm.com/code/?p=23793&preview=true)
 
 # Links
 
