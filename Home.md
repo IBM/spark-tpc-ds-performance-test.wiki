@@ -54,7 +54,6 @@ When the reader has completed this journey, they will understand the following:
 # Flow
 
 ![](https://github.com/IBM/spark-tpc-ds-performance-test/blob/master/doc/source/images/architecture.png)
-![](https://github.com/IBM/spark-tpc-ds-performance-test/blob/master/doc/source/images/architecture2.png)
 
 * Commandline
   1. Compile the toolkit and generate the TPC-DS dataset by using the toolkit.
